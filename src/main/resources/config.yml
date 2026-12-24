@@ -1,0 +1,3 @@
+minuty-gry: 60
+# komenda z konsoli dajaca klucz, {gracz} = nick. USTAW swoja komende od FIREBOX!
+nagroda: "crate key give {gracz} firebox 1"

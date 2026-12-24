@@ -1,0 +1,8 @@
+name: FirestarPolecenia
+version: '1.0'
+main: pl.firestar.polecenia.Polecenia
+api-version: '1.21'
+commands:
+  polecil:
+    description: Kto cie zaprosil
+    usage: /polecil <nick>
